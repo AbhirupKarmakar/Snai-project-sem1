@@ -215,6 +215,14 @@ console.log('HAPPY', 'NEW', 'YEAR', 2020)
 console.log('Welcome', 'to', 30, 'Days', 'Of', 'JavaScript')
 ```
 
+Bu nümunə konsolda belə görünür:
+
+```text
+Hello World !
+HAPPY NEW YEAR 2020
+Welcome to 30 Days Of JavaScript
+```
+
 Yuxarıdakı kod parçasından göründüyü kimi, _console.log()_ çoxlu arqument qəbul edə bilər.
 
 Təbrik edirik! Siz ilk JavaScript kodunuzu _console.log()_ istifadə edərək yazdınız.
